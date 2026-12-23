@@ -1,12 +1,18 @@
 # EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation
 
+**Bowen Yang¹\*‡, Ruizhe Yang²\*, Xinke Lyu³, Zhongzhong Liu⁴, Xin Qiu⁵, Xu-Yao Zhang¹, Zhicheng Wang⁵†, Jian Xu¹†**
+
+¹Institute of Automation, Chinese Academy of Sciences · ²Harbin Institute of Technology · ³Beijing University of Posts and Telecommunications · ⁴University of the Chinese Academy of Sciences · ⁵Powertech Inc.  
+<sub>\*Equal contribution · †Corresponding authors · ‡Work conducted during an internship at Powertech Inc.</sub>
+
+[![Paper PDF](https://img.shields.io/badge/Paper-PDF-2D333B?style=flat-square&logo=adobeacrobatreader&logoColor=white)](paper/2611.40708v1.pdf)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.40708-2D333B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.40708)
 [![alphaXiv](https://img.shields.io/badge/alphaXiv-2611.40708-2D333B?style=flat-square)](https://www.alphaxiv.org/abs/2611.40708)
 [![Python](https://img.shields.io/badge/Python-3.10+-2D333B?style=flat-square&logo=python&logoColor=white)](#installation)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-2D333B?style=flat-square&logo=pytorch&logoColor=white)](#installation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2D333B?style=flat-square)](LICENSE)
 
-Official implementation of **EgoMIP** (*"EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation"*), a unified **World–Contact–Action (WCA)** framework that combines transferable visual foresight from human egocentric videos with embodiment-specific 2.5D contact trajectory modeling and visuomotor action generation.
+Official implementation of **EgoMIP** (*"EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation"*, [preprint PDF](paper/2611.40708v1.pdf)), a unified **World–Contact–Action (WCA)** framework that combines transferable visual foresight from human egocentric videos with embodiment-specific 2.5D contact trajectory modeling and visuomotor action generation.
 
 ---
 
