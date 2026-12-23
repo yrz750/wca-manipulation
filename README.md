@@ -77,12 +77,12 @@ EgoMIP/
 
 ## Pretrained Checkpoints
 
-Pretrained weights are hosted on the [**GitHub Releases (`v0.1.0`)**](https://github.com/yrz750/EgoMIP/releases/tag/v0.1.0) page:
+Pretrained weights are hosted on the [**GitHub Releases (`v0.1.0`)**](https://github.com/yrz750/wca-manipulation/releases/tag/v0.1.0) page:
 
 | Checkpoint | Stage | Description | Download |
 | :--- | :---: | :--- | :---: |
-| `egomip_stage2_control_step118218.pt` | Stage 2 | 50-task RoboTwin WCA policy + prior adapter (robot-only Stage 1 & 2) | [Release v0.1.0](https://github.com/yrz750/EgoMIP/releases/tag/v0.1.0) |
-| `egomip_stage2_final_step118218.pt` | Stage 2 | 50-task RoboTwin WCA policy + EgoDex/HumanGen co-training & prior adapter | [Release v0.1.0](https://github.com/yrz750/EgoMIP/releases/tag/v0.1.0) |
+| `egomip_stage2_control_step118218.pt` | Stage 2 | 50-task RoboTwin WCA policy + prior adapter (robot-only Stage 1 & 2) | [Release v0.1.0](https://github.com/yrz750/wca-manipulation/releases/tag/v0.1.0) |
+| `egomip_stage2_final_step118218.pt` | Stage 2 | 50-task RoboTwin WCA policy + EgoDex/HumanGen co-training & prior adapter | [Release v0.1.0](https://github.com/yrz750/wca-manipulation/releases/tag/v0.1.0) |
 
 ---
 
