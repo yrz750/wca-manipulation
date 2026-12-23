@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+
+# Large data, checkpoints, and outputs
+data/
+runs/
+eval_outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.h5
+*.hdf5
+*.mp4
+*.log
+*.jsonl

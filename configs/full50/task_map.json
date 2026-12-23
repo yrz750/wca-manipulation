@@ -1,0 +1,1253 @@
+{
+ "comment": "Full 50-task RoboTwin -> EgoDex task-label map (2026-10-28). strength: S same object+action, M same skill/related object, W generic manipulation. Fixed before any 50-task result. TACO (2026-10-28): triplet rule in scripts/data/build_taco_cache.py::robot_task (hit+hammer -> beat_block_hammer S; roller -> grab_roller M; empty/pour in some -> dump_bin_bigbin M; other pan -> lift_pot W); 'parts' empty = not an EgoDex download.",
+ "robot_to_egodex": {
+  "adjust_bottle": [
+   {
+    "egodex_task": "screw_unscrew_bottle_cap",
+    "parts": [
+     "part4"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "pour",
+    "parts": [
+     "part4"
+    ],
+    "strength": "M"
+   }
+  ],
+  "beat_block_hammer": [
+   {
+    "egodex_task": "insert_dump_blocks",
+    "parts": [
+     "part3"
+    ],
+    "strength": "W"
+   },
+   {
+    "egodex_task": "vertical_pick_place",
+    "parts": [
+     "part5"
+    ],
+    "strength": "W"
+   },
+   {
+    "egodex_task": "taco_hit_hammer_box",
+    "parts": [],
+    "strength": "S",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_hit_hammer_helmet",
+    "parts": [],
+    "strength": "S",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_hit_hammer_toy",
+    "parts": [],
+    "strength": "S",
+    "source": "taco"
+   }
+  ],
+  "blocks_ranking_rgb": [
+   {
+    "egodex_task": "arrange_topple_dominoes",
+    "parts": [
+     "part1"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "insert_dump_blocks",
+    "parts": [
+     "part3"
+    ],
+    "strength": "M"
+   }
+  ],
+  "blocks_ranking_size": [
+   {
+    "egodex_task": "arrange_topple_dominoes",
+    "parts": [
+     "part1"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "insert_dump_blocks",
+    "parts": [
+     "part3"
+    ],
+    "strength": "M"
+   }
+  ],
+  "click_alarmclock": [
+   {
+    "egodex_task": "push_pop_toy",
+    "parts": [
+     "part4",
+     "extra"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "point_and_click_remote",
+    "parts": [
+     "part4"
+    ],
+    "strength": "M"
+   }
+  ],
+  "click_bell": [
+   {
+    "egodex_task": "push_pop_toy",
+    "parts": [
+     "part4",
+     "extra"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "point_and_click_remote",
+    "parts": [
+     "part4"
+    ],
+    "strength": "M"
+   }
+  ],
+  "dump_bin_bigbin": [
+   {
+    "egodex_task": "pour",
+    "parts": [
+     "part4"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "scoop_dump_ice",
+    "parts": [
+     "part4"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "taco_empty_bowl_bowl",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_bowl_cup",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_bowl_kettle",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_bowl_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_box_cup",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_box_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_cup_bowl",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_cup_kettle",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_cup_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_cup_teapot",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_kettle_bowl",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_kettle_cup",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_kettle_kettle",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_kettle_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_kettle_teapot",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_plate_bowl",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_plate_box",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_plate_cup",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_plate_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_plate_teapot",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_teapot_cup",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_teapot_kettle",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_teapot_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_empty_teapot_teapot",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_bowl_bowl",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_bowl_cup",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_bowl_kettle",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_bowl_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_box_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_cup_bowl",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_cup_cup",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_cup_kettle",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_cup_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_cup_teapot",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_kettle_bowl",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_kettle_cup",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_kettle_kettle",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_kettle_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_kettle_teapot",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_plate_bowl",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_plate_box",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_plate_cup",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_plate_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_plate_teapot",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_teapot_bowl",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_teapot_cup",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_teapot_kettle",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_teapot_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_pour_in_some_teapot_teapot",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   }
+  ],
+  "grab_roller": [
+   {
+    "egodex_task": "pick_up_and_put_down_case_or_bag",
+    "parts": [
+     "part3"
+    ],
+    "strength": "W"
+   },
+   {
+    "egodex_task": "taco_brush_roller_bowl",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_brush_roller_box",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_brush_roller_kettle",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_brush_roller_pan",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_brush_roller_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_dust_roller_bowl",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_dust_roller_box",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_dust_roller_kettle",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_dust_roller_pan",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_dust_roller_plate",
+    "parts": [],
+    "strength": "M",
+    "source": "taco"
+   }
+  ],
+  "handover_block": [
+   {
+    "egodex_task": "throw_and_catch_ball",
+    "parts": [
+     "part5"
+    ],
+    "strength": "W"
+   },
+   {
+    "egodex_task": "insert_dump_blocks",
+    "parts": [
+     "part3"
+    ],
+    "strength": "W"
+   }
+  ],
+  "handover_mic": [
+   {
+    "egodex_task": "throw_and_catch_ball",
+    "parts": [
+     "part5"
+    ],
+    "strength": "W"
+   }
+  ],
+  "hanging_mug": [
+   {
+    "egodex_task": "insert_remove_cups_from_rack",
+    "parts": [
+     "part3"
+    ],
+    "strength": "S"
+   }
+  ],
+  "lift_pot": [
+   {
+    "egodex_task": "boil_serve_egg",
+    "parts": [
+     "part1"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "add_remove_lid",
+    "parts": [
+     "part1"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "taco_brush_brush_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_brush_eraser_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_cut_knife_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_cut_spatula_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_cut_spoon_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_dust_brush_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_put_in_bowl_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_put_in_spatula_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_put_in_spoon_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_put_out_bowl_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_put_out_spatula_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_put_out_spoon_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_scrape_off_knife_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_scrape_off_spatula_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_scrape_off_spoon_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_skim_off_bowl_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_skim_off_spatula_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_skim_off_spoon_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_stir_fry_spatula_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_stir_fry_spoon_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_stir_spatula_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   },
+   {
+    "egodex_task": "taco_stir_spoon_pan",
+    "parts": [],
+    "strength": "W",
+    "source": "taco"
+   }
+  ],
+  "move_can_pot": [
+   {
+    "egodex_task": "boil_serve_egg",
+    "parts": [
+     "part1"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "basic_pick_place",
+    "parts": [
+     "extra"
+    ],
+    "strength": "W"
+   }
+  ],
+  "move_pillbottle_pad": [
+   {
+    "egodex_task": "vertical_pick_place",
+    "parts": [
+     "part5"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "screw_unscrew_bottle_cap",
+    "parts": [
+     "part4"
+    ],
+    "strength": "W"
+   }
+  ],
+  "move_playingcard_away": [
+   {
+    "egodex_task": "deal_gather_cards",
+    "parts": [
+     "part1"
+    ],
+    "strength": "S"
+   }
+  ],
+  "move_stapler_pad": [
+   {
+    "egodex_task": "staple_paper",
+    "parts": [
+     "part4"
+    ],
+    "strength": "M"
+   }
+  ],
+  "open_laptop": [
+   {
+    "egodex_task": "open_close_insert_remove_case",
+    "parts": [
+     "part3"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "type_keyboard",
+    "parts": [
+     "part5"
+    ],
+    "strength": "W"
+   }
+  ],
+  "open_microwave": [
+   {
+    "egodex_task": "stock_unstock_fridge",
+    "parts": [
+     "part4"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "open_close_insert_remove_box",
+    "parts": [
+     "part3"
+    ],
+    "strength": "M"
+   }
+  ],
+  "pick_diverse_bottles": [
+   {
+    "egodex_task": "vertical_pick_place",
+    "parts": [
+     "part5"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "screw_unscrew_bottle_cap",
+    "parts": [
+     "part4"
+    ],
+    "strength": "W"
+   }
+  ],
+  "pick_dual_bottles": [
+   {
+    "egodex_task": "vertical_pick_place",
+    "parts": [
+     "part5"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "pour",
+    "parts": [
+     "part4"
+    ],
+    "strength": "W"
+   }
+  ],
+  "place_a2b_left": [
+   {
+    "egodex_task": "basic_pick_place",
+    "parts": [
+     "extra"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "declutter_desk",
+    "parts": [
+     "part1"
+    ],
+    "strength": "M"
+   }
+  ],
+  "place_a2b_right": [
+   {
+    "egodex_task": "basic_pick_place",
+    "parts": [
+     "extra"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "declutter_desk",
+    "parts": [
+     "part1"
+    ],
+    "strength": "M"
+   }
+  ],
+  "place_bread_basket": [
+   {
+    "egodex_task": "pick_place_food",
+    "parts": [
+     "part4"
+    ],
+    "strength": "S"
+   },
+   {
+    "egodex_task": "basic_pick_place",
+    "parts": [
+     "extra"
+    ],
+    "strength": "M"
+   }
+  ],
+  "place_bread_skillet": [
+   {
+    "egodex_task": "fry_bread",
+    "parts": [
+     "part1"
+    ],
+    "strength": "S"
+   },
+   {
+    "egodex_task": "make_sandwich",
+    "parts": [
+     "part3",
+     "extra"
+    ],
+    "strength": "M"
+   }
+  ],
+  "place_burger_fries": [
+   {
+    "egodex_task": "make_sandwich",
+    "parts": [
+     "part3",
+     "extra"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "pick_place_food",
+    "parts": [
+     "part4"
+    ],
+    "strength": "M"
+   }
+  ],
+  "place_can_basket": [
+   {
+    "egodex_task": "pick_place_food",
+    "parts": [
+     "part4"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "insert_remove_bagging",
+    "parts": [
+     "part3"
+    ],
+    "strength": "M"
+   }
+  ],
+  "place_cans_plasticbox": [
+   {
+    "egodex_task": "open_close_insert_remove_tupperware",
+    "parts": [
+     "part3"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "stack_unstack_tupperware",
+    "parts": [
+     "part5",
+     "extra"
+    ],
+    "strength": "M"
+   }
+  ],
+  "place_container_plate": [
+   {
+    "egodex_task": "stack_unstack_plates",
+    "parts": [
+     "part5"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "clean_tableware",
+    "parts": [
+     "part1"
+    ],
+    "strength": "M"
+   }
+  ],
+  "place_dual_shoes": [
+   {
+    "egodex_task": "tie_and_untie_shoelace",
+    "parts": [
+     "part5"
+    ],
+    "strength": "W"
+   },
+   {
+    "egodex_task": "pick_up_and_put_down_case_or_bag",
+    "parts": [
+     "part3"
+    ],
+    "strength": "W"
+   }
+  ],
+  "place_empty_cup": [
+   {
+    "egodex_task": "stack_unstack_cups",
+    "parts": [
+     "part5"
+    ],
+    "strength": "S"
+   },
+   {
+    "egodex_task": "clean_cups",
+    "parts": [
+     "part1"
+    ],
+    "strength": "M"
+   }
+  ],
+  "place_fan": [
+   {
+    "egodex_task": "basic_pick_place",
+    "parts": [
+     "extra"
+    ],
+    "strength": "W"
+   },
+   {
+    "egodex_task": "vertical_pick_place",
+    "parts": [
+     "part5"
+    ],
+    "strength": "W"
+   }
+  ],
+  "place_mouse_pad": [
+   {
+    "egodex_task": "declutter_desk",
+    "parts": [
+     "part1"
+    ],
+    "strength": "W"
+   },
+   {
+    "egodex_task": "type_keyboard",
+    "parts": [
+     "part5"
+    ],
+    "strength": "W"
+   }
+  ],
+  "place_object_basket": [
+   {
+    "egodex_task": "throw_collect_objects",
+    "parts": [
+     "part5"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "insert_remove_bagging",
+    "parts": [
+     "part3"
+    ],
+    "strength": "M"
+   }
+  ],
+  "place_object_scale": [
+   {
+    "egodex_task": "measure_objects",
+    "parts": [
+     "part3"
+    ],
+    "strength": "W"
+   },
+   {
+    "egodex_task": "basic_pick_place",
+    "parts": [
+     "extra"
+    ],
+    "strength": "W"
+   }
+  ],
+  "place_object_stand": [
+   {
+    "egodex_task": "vertical_pick_place",
+    "parts": [
+     "part5"
+    ],
+    "strength": "M"
+   }
+  ],
+  "place_phone_stand": [
+   {
+    "egodex_task": "charge_uncharge_device",
+    "parts": [
+     "part1"
+    ],
+    "strength": "M"
+   }
+  ],
+  "place_shoe": [
+   {
+    "egodex_task": "tie_and_untie_shoelace",
+    "parts": [
+     "part5"
+    ],
+    "strength": "W"
+   }
+  ],
+  "press_stapler": [
+   {
+    "egodex_task": "staple_paper",
+    "parts": [
+     "part4"
+    ],
+    "strength": "S"
+   },
+   {
+    "egodex_task": "point_and_click_remote",
+    "parts": [
+     "part4"
+    ],
+    "strength": "M"
+   }
+  ],
+  "put_bottles_dustbin": [
+   {
+    "egodex_task": "throw_collect_objects",
+    "parts": [
+     "part5"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "declutter_desk",
+    "parts": [
+     "part1"
+    ],
+    "strength": "W"
+   }
+  ],
+  "put_object_cabinet": [
+   {
+    "egodex_task": "insert_remove_drawer",
+    "parts": [
+     "part3"
+    ],
+    "strength": "M"
+   },
+   {
+    "egodex_task": "insert_remove_bookshelf",
+    "parts": [
+     "part3"
+    ],
+    "strength": "M"
+   }
+  ],
+  "rotate_qrcode": [
+   {
+    "egodex_task": "use_rubiks_cube",
+    "parts": [
+     "part5"
+    ],
+    "strength": "W"
+   },
+   {
+    "egodex_task": "flip_pages",
+    "parts": [
+     "part1"
+    ],
+    "strength": "W"
+   }
+  ],
+  "scan_object": [
+   {
+    "egodex_task": "point_and_click_remote",
+    "parts": [
+     "part4"
+    ],
+    "strength": "W"
+   },
+   {
+    "egodex_task": "charge_uncharge_device",
+    "parts": [
+     "part1"
+    ],
+    "strength": "W"
+   }
+  ],
+  "shake_bottle": [
+   {
+    "egodex_task": "screw_unscrew_bottle_cap",
+    "parts": [
+     "part4"
+    ],
+    "strength": "W"
+   },
+   {
+    "egodex_task": "pour",
+    "parts": [
+     "part4"
+    ],
+    "strength": "W"
+   }
+  ],
+  "shake_bottle_horizontally": [
+   {
+    "egodex_task": "screw_unscrew_bottle_cap",
+    "parts": [
+     "part4"
+    ],
+    "strength": "W"
+   },
+   {
+    "egodex_task": "pour",
+    "parts": [
+     "part4"
+    ],
+    "strength": "W"
+   }
+  ],
+  "stack_blocks_three": [
+   {
+    "egodex_task": "stack",
+    "parts": [
+     "part5"
+    ],
+    "strength": "S"
+   },
+   {
+    "egodex_task": "build_unstack_lego",
+    "parts": [
+     "part1",
+     "extra"
+    ],
+    "strength": "M"
+   }
+  ],
+  "stack_blocks_two": [
+   {
+    "egodex_task": "stack",
+    "parts": [
+     "part5"
+    ],
+    "strength": "S"
+   },
+   {
+    "egodex_task": "build_unstack_lego",
+    "parts": [
+     "part1",
+     "extra"
+    ],
+    "strength": "M"
+   }
+  ],
+  "stack_bowls_three": [
+   {
+    "egodex_task": "stack_unstack_bowls",
+    "parts": [
+     "part5"
+    ],
+    "strength": "S"
+   },
+   {
+    "egodex_task": "stack_unstack_plates",
+    "parts": [
+     "part5"
+    ],
+    "strength": "M"
+   }
+  ],
+  "stack_bowls_two": [
+   {
+    "egodex_task": "stack_unstack_bowls",
+    "parts": [
+     "part5"
+    ],
+    "strength": "S"
+   },
+   {
+    "egodex_task": "stack_unstack_plates",
+    "parts": [
+     "part5"
+    ],
+    "strength": "M"
+   }
+  ],
+  "stamp_seal": [
+   {
+    "egodex_task": "stamp_paper",
+    "parts": [
+     "extra"
+    ],
+    "strength": "S"
+   }
+  ],
+  "turn_switch": [
+   {
+    "egodex_task": "insert_remove_plug_socket",
+    "parts": [
+     "part3"
+    ],
+    "strength": "W"
+   },
+   {
+    "egodex_task": "lock_unlock_key",
+    "parts": [
+     "part3"
+    ],
+    "strength": "W"
+   }
+  ]
+ }
+}

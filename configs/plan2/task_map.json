@@ -1,0 +1,21 @@
+{
+  "comment": "Plan 2 (2026-10-25): 10 RoboTwin tasks with skill-matched EgoDex tasks, fixed before any plan-2 result. Sizes from the zip central directories (data/egodex_candidate_sizes.json).",
+  "robot_to_egodex": {
+    "stack_blocks_two":   [{"egodex_task": "stack", "parts": ["part5"]},
+                           {"egodex_task": "build_unstack_lego", "parts": ["extra"]}],
+    "stack_bowls_two":    [{"egodex_task": "stack_unstack_bowls", "parts": ["part5"]},
+                           {"egodex_task": "stack_unstack_plates", "parts": ["part5"]}],
+    "stamp_seal":         [{"egodex_task": "stamp_paper", "parts": ["extra"]}],
+    "press_stapler":      [{"egodex_task": "staple_paper", "parts": ["part4"]},
+                           {"egodex_task": "point_and_click_remote", "parts": ["part4"]}],
+    "open_microwave":     [{"egodex_task": "stock_unstock_fridge", "parts": ["part4"]},
+                           {"egodex_task": "open_close_insert_remove_box", "parts": ["part3"]}],
+    "put_object_cabinet": [{"egodex_task": "insert_remove_drawer", "parts": ["part3"]}],
+    "hanging_mug":        [{"egodex_task": "insert_remove_cups_from_rack", "parts": ["part3"]}],
+    "place_bread_basket": [{"egodex_task": "pick_place_food", "parts": ["part4"]},
+                           {"egodex_task": "basic_pick_place", "parts": ["extra"]}],
+    "dump_bin_bigbin":    [{"egodex_task": "pour", "parts": ["part4"]},
+                           {"egodex_task": "scoop_dump_ice", "parts": ["part4"]}]
+    ,"open_laptop":       [{"egodex_task": "open_close_insert_remove_case", "parts": ["part3"]}]
+  }
+}

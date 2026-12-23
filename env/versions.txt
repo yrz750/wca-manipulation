@@ -1,0 +1,7 @@
+Python 3.10.20
+Python 3.10.20
+NVIDIA GeForce RTX 4090, 610.43.02
+train torch 2.7.1+cu128 cuda 12.8
+sim torch 2.7.1+cu128 sapien 3.0.0b1
+RoboTwin 30954692d06ba7e89f7a6b76064f4062c488fa81 https://github.com/RoboTwin-Platform/RoboTwin.git
+LiLa-WAM source: baseline freeze of teee000/LiLa-WAM@65a3203 (models identical to upstream 339860f)

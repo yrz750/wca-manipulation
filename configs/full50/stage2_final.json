@@ -1,0 +1,115 @@
+{
+  "seed": 0,
+  "dino_checkpoint": "${LILA_BASELINE}/inputs/dinov3-vitl16-pretrain-lvd1689m",
+  "feat_layers": [
+    -12,
+    -8,
+    -4
+  ],
+  "norm_stats": "${LILA_BASELINE}/inputs/stat-500-all.json",
+  "model": {
+    "mask_mode": "full",
+    "use_context": true,
+    "context_tokens": 40,
+    "context_dim": 1024,
+    "far_queries": 8,
+    "far_steps": 16
+  },
+  "loss": {
+    "lambda_world": 0.5,
+    "human_weight": 1.0,
+    "effect_beta": 0.0,
+    "robot_lila_term": false,
+    "p_plan": 0.15,
+    "p_hide_motion": 0.15,
+    "p_act": 0.0,
+    "lambda_far": 0.5
+  },
+  "data": {
+    "robot": {
+      "dataset_dir": "${FMOT_DATA}/robotwin50_stationary_cleaned",
+      "packed_dir": "${FMOT_DATA}/packed_robotwin50",
+      "data_mode": "both",
+      "indices_config": {
+        "state_indices": [
+          0
+        ],
+        "camera_indices": [
+          0
+        ],
+        "action_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      "camera_names": [
+        "head_camera"
+      ],
+      "image_size": [
+        320,
+        240
+      ],
+      "task_cond_dir": "${LILA_BASELINE}/inputs/data-500-taskcond",
+      "use_future_feat": true,
+      "far_steps": 16
+    },
+    "prompts": {
+      "file": "${FMOT_DATA}/humangen_prompts_robotwin.npz",
+      "p_prompt": 0.8,
+      "p_null_vtt": 0.5
+    }
+  },
+  "train": {
+    "steps": 118218,
+    "lr": 4e-05,
+    "lr_min": 4e-05,
+    "betas": [
+      0.9,
+      0.99
+    ],
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "robot_batch": 128,
+    "grad_accum": 1,
+    "num_workers": 6,
+    "num_workers_human": 8,
+    "log_every": 50,
+    "save_every": 39406,
+    "resume_every": 2000,
+    "human_batch": 0
+  },
+  "output_dir": "${FMOT_RUNS}/full50_stage2_final",
+  "_comment": "FORMAL stage 2 (= LiLa stage 2: 3 epochs, constant 4e-5, robot data) FINAL: + in-context HumanGen prompts and far-motion head. 4 GPUs.",
+  "init_fmot_checkpoint": "${FMOT_RUNS}/full50_stage1_final/checkpoint_step_472872.pt",
+  "init_context_from_world": true
+}
